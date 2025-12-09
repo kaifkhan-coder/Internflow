@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { BookOpen, Code, Terminal, Users, Cpu, Globe, ArrowRight, CheckCircle, Menu, X, MessageCircle, Phone, Mail, MapPin, ChevronDown, ChevronUp, ExternalLink } from 'lucide-react';
-import Image from './Khan Kaif.jpeg';
+import Image from './Khan-Kaif.jpeg';
 interface PublicProps {
   view: string;
   onChangeView: (view: string) => void;
@@ -135,7 +135,7 @@ const Home: React.FC<{onChangeView: (v:string)=>void}> = ({ onChangeView }) => (
     <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl w-full animate-fade-in delay-200">
        <FeatureCard icon={<Code />} title="Web Development" desc="Full stack MERN, Next.js, and modern UI/UX principles." />
        <FeatureCard icon={<Terminal />} title="Machine Learning" desc="Python, TensorFlow, PyTorch, and Data Science fundamentals." />
-       <FeatureCard icon={<Users />} title="1:1 Mentorship" desc="Get guided by industry experts from top tech companies." />
+       <FeatureCard icon={<Users />} title="Master DSA" desc="Get guided and teach by mentors who actually teachs the DSA." />
     </div>
 
     {/* Why Choose Us */}
@@ -182,38 +182,137 @@ const About: React.FC = () => (
       </p>
     </div>
 
-    {/* Founder/Lead Profile */}
-    <div className="bg-gradient-to-r from-blue-900/40 to-purple-900/40 p-8 rounded-2xl border border-white/10 flex flex-col md:flex-row items-center gap-8">
-      <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-primary shadow-xl flex-shrink-0 bg-gray-800">
-        <img 
-          src= {Image}
-          onError={(e) => {
-            e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop";
-          }}
-          alt="Khan Mohammed Kaif" 
-          className="w-full h-full object-cover"
-        />
-      </div>
-      <div className="text-center md:text-left flex-grow">
-        <h3 className="text-2xl font-bold text-white mb-2">Khan Mohammed Kaif</h3>
-        <p className="text-primary font-medium mb-4">Web Development Mentor</p>
-        <div className="flex flex-wrap justify-center md:justify-start gap-2 mb-4">
-          {['React', 'HTML', 'CSS', 'Node.js', 'Database'].map(skill => (
-            <span key={skill} className="px-3 py-1 bg-white/10 rounded-full text-xs text-gray-300 border border-white/5">
-              {skill}
-            </span>
-          ))}
-        </div>
-        <a 
-          href="https://68fce820d22b69add316060a--earnest-genie-e46231.netlify.app/" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-4 py-2 bg-primary/20 hover:bg-primary/30 text-primary border border-primary/50 rounded-lg transition-colors text-sm font-semibold"
-        >
-          <Globe className="w-4 h-4" /> View Portfolio <ExternalLink className="w-3 h-3" />
-        </a>
-      </div>
+<div className="mb-16">
+  <h2 className="text-3xl font-bold text-white mb-6">Projects</h2>
+
+  <div className="space-y-4">
+    <div className="bg-white/5 border border-white/10 rounded-xl p-5">
+      <h3 className="text-xl font-bold text-primary mb-2">
+        Snap Solve Calculator
+      </h3>
+      <a
+        href="https://github.com/kaifkhan-coder/Solve-Calculator"
+        target="_blank"
+        className="text-sm text-blue-400 hover:underline"
+      >
+        Explore Repo
+      </a>
     </div>
+
+    <div className="bg-white/5 border border-white/10 rounded-xl p-5">
+      <h3 className="text-xl font-bold text-primary mb-2">
+        AI Content Generator
+      </h3>
+      <a
+        href="https://github.com/kaifkhan-coder/AI-Content-Generator"
+        target="_blank"
+        className="text-sm text-blue-400 hover:underline"
+      >
+        Explore Repo
+      </a>
+    </div>
+  </div>
+</div>
+
+    {/* Founder/Lead Profile */}
+<div className="space-y-10">
+  
+  {/* ===== Mentor 1 : Khan Kaif ===== */}
+  <div className="bg-gradient-to-r from-blue-900/40 to-purple-900/40 p-8 rounded-2xl border border-white/10 flex flex-col md:flex-row items-center gap-8">
+    
+    <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-primary shadow-xl flex-shrink-0 bg-gray-800">
+      <img 
+        src={Image}
+        onError={(e) => {
+          e.currentTarget.src =
+            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop";
+        }}
+        alt="Khan Mohammed Kaif"
+        className="w-full h-full object-cover"
+      />
+    </div>
+
+    <div className="text-center md:text-left flex-grow">
+      <h3 className="text-2xl font-bold text-white mb-2">
+        Khan Mohammed Kaif
+      </h3>
+      <p className="text-primary font-medium mb-4">
+        Web Development Mentor
+      </p>
+
+      <div className="flex flex-wrap justify-center md:justify-start gap-2 mb-4">
+        {['React', 'HTML', 'CSS', 'Node.js', 'Database'].map(skill => (
+          <span
+            key={skill}
+            className="px-3 py-1 bg-white/10 rounded-full text-xs text-gray-300 border border-white/5"
+          >
+            {skill}
+          </span>
+        ))}
+      </div>
+
+      {/* Portfolio ONLY for Kaif */}
+      <a
+        href="https://68fce820d22b69add316060a--earnest-genie-e46231.netlify.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-2 px-4 py-2 bg-primary/20 hover:bg-primary/30 text-primary border border-primary/50 rounded-lg transition-colors text-sm font-semibold"
+      >
+        <Globe className="w-4 h-4" />
+        View Portfolio
+        <ExternalLink className="w-3 h-3" />
+      </a>
+    </div>
+  </div>
+
+  {/* ===== Mentor 2 : Khan Mujibullah ===== */}
+  <div className="bg-gradient-to-r from-blue-900/40 to-purple-900/40 p-8 rounded-2xl border border-white/10 flex flex-col md:flex-row items-center gap-8">
+    
+    <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-primary shadow-xl flex-shrink-0 bg-gray-800">
+      <img 
+        src="https://picsum.photos/300"
+        onError={(e) => {
+          e.currentTarget.src =
+            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop";
+        }}
+        alt="Khan Mujibullah"
+        className="w-full h-full object-cover"
+      />
+    </div>
+
+    <div className="text-center md:text-left flex-grow">
+      <h3 className="text-2xl font-bold text-white mb-2">
+        Khan Mujibullah
+      </h3>
+      <p className="text-primary font-medium mb-4">
+        DSA Specialist Mentor & Expert
+      </p>
+
+      <div className="flex flex-wrap justify-center md:justify-start gap-2">
+        {[
+          'Arrays',
+          'Linked List',
+          'Stack',
+          'Queue',
+          'Sorting Algorithms',
+          'DP',
+          'Database'
+        ].map(skill => (
+          <span
+            key={skill}
+            className="px-3 py-1 bg-white/10 rounded-full text-xs text-gray-300 border border-white/5"
+          >
+            {skill}
+          </span>
+        ))}
+      </div>
+
+      {/* NO Portfolio for Mujibullah ✅ */}
+    </div>
+  </div>
+
+</div>
+
   </div>
 );
 
