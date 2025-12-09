@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { BookOpen, Code, Terminal, Users, Cpu, Globe, ArrowRight, CheckCircle, Menu, X, MessageCircle, Phone, Mail, MapPin, ChevronDown, ChevronUp, ExternalLink } from 'lucide-react';
 import Image from './Khan-Kaif.jpeg';
+<link rel="icon" type="image/x-icon" href="InternFlow.jpeg" />
 interface PublicProps {
   view: string;
   onChangeView: (view: string) => void;
